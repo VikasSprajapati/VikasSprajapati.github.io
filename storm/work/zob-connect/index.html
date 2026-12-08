@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zob Connect · Vikas Prajapati</title>
+<meta name="description" content="Case study: a field-force HRMS with geofenced, face-verified attendance, KYC onboarding and a React Native app, shipped to production in two months.">
+<meta name="author" content="Vikas Prajapati">
+<link rel="canonical" href="https://vikassprajapati.github.io/work/zob-connect/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Vikas Prajapati">
+<meta property="og:title" content="Zob Connect · Case study by Vikas Prajapati">
+<meta property="og:description" content="Case study: a field-force HRMS with geofenced, face-verified attendance, KYC onboarding and a React Native app, shipped to production in two months.">
+<meta property="og:url" content="https://vikassprajapati.github.io/work/zob-connect/">
+<meta property="og:image" content="https://vikassprajapati.github.io/../../../assets/apps/zc-dashboard.jpg">
+<meta property="og:image:secure_url" content="https://vikassprajapati.github.io/../../../assets/apps/zc-dashboard.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1440">
+<meta property="og:image:height" content="900">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Zob Connect · Case study by Vikas Prajapati">
+<meta name="twitter:description" content="Case study: a field-force HRMS with geofenced, face-verified attendance, KYC onboarding and a React Native app, shipped to production in two months.">
+<meta name="twitter:image" content="https://vikassprajapati.github.io/../../../assets/apps/zc-dashboard.jpg">
+<meta name="theme-color" content="#0B0B0C" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F5F5F3" media="(prefers-color-scheme: light)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0A0A'/%3E%3Cpath d='M10 16h7l6 26 6-26h7l-9.5 34h-7z M38 16h10c7 0 11 4 11 10.5S55 37 48 37h-3.5v13H38z m6.5 6v9H48c3 0 4.5-1.6 4.5-4.5S51 22 48 22z' fill='%23F5F5F3'/%3E%3C/svg%3E">
+<link rel="preload" href="../../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(){var d=document.documentElement;d.classList.add('js');var p='storm';try{var t=localStorage.getItem('vp-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);var s=localStorage.getItem('vp-palette');if(s==='storm'||s==='monsoon'||s==='dusk'||s==='ember')p=s;}catch(e){}d.setAttribute('data-palette',p);})();</script>
+<link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body class="case-page">
+<a href="#main" class="skip">Skip to content</a>
+<header class="rail" id="top">
+  <a class="mark" href="../../#hero" aria-label="Vikas Prajapati, home">VP</a>
+  <p class="rail-name"><b>Vikas Prajapati</b><span>Full stack &amp; integration engineer</span></p>
+  <nav class="rail-nav" aria-label="Sections">
+    <ul id="navLinks">
+      <li><a href="../../#work">Work</a></li>
+      <li><a href="../../#storefronts">Stores</a></li>
+      <li><a href="../../#experience">Experience</a></li>
+      <li><a href="../../#projects">Projects</a></li>
+      <li><a href="../../#skills">Skills</a></li>
+      <li><a href="../../#about">About</a></li>
+      <li><a href="../../#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <dl class="cond">
+    <div><dt>Status</dt><dd>Open to roles and freelance projects</dd></div>
+    <div><dt>Based</dt><dd>Navi Mumbai, India</dd></div>
+    <div><dt>Local time</dt><dd><time class="clock">India (IST)</time></dd></div>
+  </dl>
+  <a class="rail-resume" href="../../../Vikas_Prajapati_Resume.pdf" download>Resume, PDF <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a>
+  <div class="tools">
+    <button class="tool" id="themeBtn" type="button" aria-label="Switch between light and dark">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13.5A8 8 0 1 1 10.5 4a6.2 6.2 0 0 0 9.5 9.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>
+    </button>
+    <div class="wx">
+      <button class="tool" id="paletteBtn" type="button" aria-label="Choose a colour weather" aria-haspopup="true" aria-expanded="false" aria-controls="palMenu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18.5h10a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.2 9.3 4.6 4.6 0 0 0 7 18.5z"/></svg>
+      </button>
+      <div class="wx-menu" id="palMenu" role="menu" aria-label="Colour weather" hidden>
+        <p class="wx-title">Weather</p>
+        <button class="pal-opt" type="button" role="menuitemradio" aria-checked="true" data-palette="storm"><span class="sw"><i style="background:#F5F5F3"></i><i style="background:#0A0A0A"></i><i style="background:#7D848C"></i></span><span><b>Storm</b><small>Paper, ink, silver</small></span></button>
+        <button class="pal-opt" type="button" role="menuitemradio" aria-checked="false" data-palette="monsoon"><span class="sw"><i style="background:#EDF1F2"></i><i style="background:#0B2230"></i><i style="background:#1F7FA3"></i></span><span><b>Monsoon</b><small>Wet slate, deep blue, teal</small></span></button>
+        <button class="pal-opt" type="button" role="menuitemradio" aria-checked="false" data-palette="dusk"><span class="sw"><i style="background:#F2F0F6"></i><i style="background:#1A1330"></i><i style="background:#6E4FD0"></i></span><span><b>Dusk</b><small>Lilac grey, night, violet</small></span></button>
+        <button class="pal-opt" type="button" role="menuitemradio" aria-checked="false" data-palette="ember"><span class="sw"><i style="background:#F4F3F1"></i><i style="background:#15110F"></i><i style="background:#D9431A"></i></span><span><b>Ember</b><small>Ash, charcoal, ember</small></span></button>
+        <p class="wx-foot">Light or dark: the sun / moon button.</p>
+      </div>
+    </div>
+    <button class="tool menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 8.5h17M3.5 15.5h17"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <div class="menu-top"><span class="menu-name">Vikas Prajapati</span><button class="tool" id="menuClose" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <nav aria-label="Menu"><ul>
+    <li><a href="../../#work">Work</a></li>
+    <li><a href="../../#storefronts">Stores</a></li>
+    <li><a href="../../#experience">Experience</a></li>
+    <li><a href="../../#projects">Projects</a></li>
+    <li><a href="../../#skills">Skills</a></li>
+    <li><a href="../../#about">About</a></li>
+    <li><a href="../../#contact">Contact</a></li>
+  </ul></nav>
+  <a class="btn line" href="../../../Vikas_Prajapati_Resume.pdf" download>Download resume <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a>
+  <p class="menu-cond">Open to roles and freelance projects · Navi Mumbai · <time class="clock">India (IST)</time></p>
+</div>
+
+<nav class="dock" aria-label="Quick links">
+  <a href="../../#work">Work</a><a href="../../#storefronts">Stores</a><a href="../../#about">About</a><a href="../../#contact">Contact</a>
+</nav>
+
+<main id="main">
+<section class="case-hero" aria-labelledby="case-h">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a><span>/</span><a href="../../#work">Work</a><span>/</span><span aria-current="page">Zob Connect</span></nav>
+  <h1 class="display case-h1" id="case-h">Zob Connect</h1>
+  <p class="case-kind">Freelance product</p>
+  <p class="lead">A field-force HRMS, from kickoff to production in two months.</p>
+  <p class="lead-2">Zob Connect tracks attendance, onboarding and compliance for staff who work at retail sites: a REST API, a React web console, and React Native apps for Android and iOS. I led a team of four and owned the architecture, the integrations and the release.</p>
+  <dl class="facts-grid"><div><dt>My role</dt><dd>Freelance lead developer: requirements, architecture, integrations, deployment</dd></div><div><dt>Timeline</dt><dd>2 months, kickoff to production</dd></div><div><dt>Platforms</dt><dd>Web console, Android and iOS</dd></div><div><dt>Live</dt><dd><a href="https://web.zobconnect.com" target="_blank" rel="noopener">web.zobconnect.com ↗</a></dd></div></dl>
+  <div class="case-figs"><p class="lead-fig"><b>2 months</b><span>kickoff to production</span></p><dl class="minor"><div><dt>3</dt><dd>apps: web, Android, iOS</dd></div><div><dt>10</dt><dd>Indian languages</dd></div><div><dt>4</dt><dd>developers led</dd></div></dl></div>
+  <figure class="shot "><img src="../../../assets/apps/zc-dashboard.jpg" width="1440" height="900" decoding="async" alt="Zob Connect admin dashboard" data-zoom="Zob Connect admin dashboard"><figcaption>web.zobconnect.com · Admin dashboard for the last 7 days.</figcaption></figure>
+</section>
+<section class="sec cs">
+  <div class="sec-head"><h2 class="display settle">The problem</h2></div>
+  <div class="prose reveal"><p>Field staff work at retail sites, not in an office. The client needed to know <b>who actually showed up, where and when</b>, and to onboard new staff with verified identity and documents before their first shift, not weeks after it.</p><p>It had to work on a phone in a shop, for people who speak many languages, and give managers a register they could trust.</p></div>
+</section>
+<section class="sec cs">
+  <div class="sec-head"><h2 class="display settle">What I built</h2><p>A mobile app for the field, and a console for HR and managers.</p></div>
+  <div class="feature-row"><div class="fr-text"><h3>Attendance a manager can check</h3><p>Every punch records where it came from and how far that is from the site.</p><ul class="ticks"><li>Selfie attendance with face verification, checked against the site's geofence</li><li>Punches outside the fence are saved and flagged for a manager, never refused</li><li>Shift-aware clock-in and clock-out rules, and a monthly log of every day</li><li>Corrections keep the original punch beside them</li></ul></div><figure class="shot "><span class="tab">Attendance</span><img src="../../../assets/apps/zc-attendance.jpg" width="1440" height="900" loading="lazy" decoding="async" alt="Zob Connect monthly attendance log" data-zoom="Zob Connect monthly attendance log"><figcaption>web.zobconnect.com · Employee names, photos and IDs are blurred.</figcaption></figure></div>
+<div class="feature-row"><div class="fr-text"><h3>Onboarding with KYC built in</h3><p>A new employee is verified and documented before they can use the app.</p><ul class="ticks"><li>PAN, Aadhaar and bank verification APIs, with a gate that blocks the app until verified</li><li>An audited document register on Google Drive (OAuth 2.0), with access logs and masked ID numbers</li><li>Bulk employee and target import</li><li>Role-based access for HR, zone, site and team managers</li></ul></div><figure class="shot "><span class="tab">Onboarding</span><img src="../../../assets/apps/zc-employees.jpg" width="1440" height="900" loading="lazy" decoding="async" alt="Zob Connect employee directory" data-zoom="Zob Connect employee directory"><figcaption>web.zobconnect.com · Employee names and contact details are blurred.</figcaption></figure></div>
+<div class="feature-row"><div class="fr-text"><h3>Reports for every level</h3><p>Attendance, sales and deployment, all following the same filters, and exportable.</p><ul class="ticks"><li>Filter by period, zone, state, city, store, team lead or designation</li><li>Attendance rate, absences, late arrivals, out-of-fence punches, average hours</li><li>Every figure on screen can be exported</li></ul></div><figure class="shot "><span class="tab">Reports</span><img src="../../../assets/apps/zc-reports.jpg" width="1440" height="900" loading="lazy" decoding="async" alt="Zob Connect reports" data-zoom="Zob Connect reports"><figcaption>web.zobconnect.com</figcaption></figure></div>
+
+</section>
+<section class="sec cs">
+  <div class="sec-head"><h2 class="display settle">The mobile app</h2><p>React Native with Expo, for Android and iOS. These screens show my own test account.</p></div>
+  <div class="phones"><figure class="phone-shot reveal"><img src="../../../assets/apps/zc-mobile-1.jpg" width="738" height="1600" loading="lazy" decoding="async" alt="Mobile app home screen with today's shift" data-zoom="Mobile app home screen with today's shift"><figcaption>Home: today's shift</figcaption></figure><figure class="phone-shot reveal"><img src="../../../assets/apps/zc-mobile-2.jpg" width="738" height="1600" loading="lazy" decoding="async" alt="Mobile app clock in and out" data-zoom="Mobile app clock in and out"><figcaption>Clock in / out</figcaption></figure><figure class="phone-shot reveal"><img src="../../../assets/apps/zc-mobile-3.jpg" width="738" height="1600" loading="lazy" decoding="async" alt="Mobile app attendance regularisation" data-zoom="Mobile app attendance regularisation"><figcaption>Regularise attendance</figcaption></figure><figure class="phone-shot reveal"><img src="../../../assets/apps/zc-mobile-4.jpg" width="738" height="1600" loading="lazy" decoding="async" alt="Mobile app leave and comp off" data-zoom="Mobile app leave and comp off"><figcaption>Leave and comp off</figcaption></figure></div><div style="margin-top:28px"><ul class="list"><li><b>Live capture:</b> each mark is a photo stamped with the time and location; gallery uploads are not accepted</li><li><b>Regularise:</b> missed a punch? Raise a correction from the phone</li><li><b>10 Indian languages</b></li><li><b>Over-the-air updates</b> with Expo EAS, so fixes reach phones without a reinstall</li></ul></div>
+</section>
+<section class="sec cs">
+  <div class="sec-head"><h2 class="display settle">How it works</h2></div>
+  <ol class="flow" style="--n:4"><li class="flow-step"><span class="k">01</span><h3>Field app</h3><ul><li>React Native + Expo</li><li>Selfie, time and location on every punch</li><li>OTA updates via Expo EAS</li></ul></li><li class="flow-step"><span class="k">02</span><h3>REST API</h3><ul><li>Node.js + Express</li><li>Roles for HR, zone, site, team</li><li>Geofence and shift rules</li></ul></li><li class="flow-step"><span class="k">03</span><h3>Data & integrations</h3><ul><li>PostgreSQL</li><li>KYC APIs: PAN, Aadhaar, bank</li><li>Google Drive (OAuth 2.0)</li><li>Email notifications</li></ul></li><li class="flow-step"><span class="k">04</span><h3>Web console</h3><ul><li>React + Vite</li><li>Live updates</li><li>Reports and exports</li></ul></li></ol><p class="flow-note">Deployed on Linux with PM2 and push-to-deploy.</p>
+</section>
+<section class="sec cs">
+  <div class="sec-head"><h2 class="display settle">How we delivered it</h2></div>
+  <div class="loop"><div class="step reveal"><h3>Requirements with the client</h3><p>Workflows, roles and compliance rules agreed with the client up front.</p></div><div class="step reveal"><h3>AI-first build</h3><p>Built with Claude Code for implementation, code review, tests, debugging and translation, all reviewed by the team.</p></div><div class="step reveal"><h3>Launch and stabilise</h3><p>Production release, then fixes shipped as over-the-air updates, so users never had to reinstall.</p></div></div>
+</section>
+<section class="sec cs">
+  <div class="sec-head"><h2 class="display settle">What I learned</h2></div>
+  <ol class="lessons"><li><span class="n">1</span><h3>Record, don't refuse</h3><p>A punch outside the fence is still saved and flagged. Refusing it would cost a worker an hour's pay over a phone glitch; a manager decides instead.</p></li><li><span class="n">2</span><h3>Plan for fixes after launch</h3><p>Over-the-air updates meant the first weeks in production could be fixed quickly, without asking anyone to reinstall.</p></li><li><span class="n">3</span><h3>AI speeds up a team; review keeps it safe</h3><p>Claude Code let four people ship three apps in two months, because every change was still reviewed and tested.</p></li></ol>
+</section>
+<section class="sec cs">
+  <div class="sec-head"><h2 class="display settle">Stack</h2></div>
+  <dl class="skills"><div><dt>Back end</dt><dd>Node.js <i>/</i> Express <i>/</i> PostgreSQL <i>/</i> REST API</dd></div><div><dt>Apps</dt><dd>React <i>/</i> Vite <i>/</i> React Native <i>/</i> Expo EAS</dd></div><div><dt>Integrations & ops</dt><dd>Google Drive API <i>/</i> OAuth 2.0 <i>/</i> KYC APIs <i>/</i> PM2 <i>/</i> Linux</dd></div></dl>
+</section>
+
+<section class="sec next-case" aria-label="More case studies">
+  <a class="next-card" href="../../work/search-optimizer/"><span>Previous case study</span><b>Search Optimizer</b><p>An AI agent that fixes SEO, AEO and GEO issues and proves each fix with an audit.</p></a>
+  <a class="next-card" href="../../work/commerce-optimizer/"><span>Next case study</span><b>Commerce Optimizer</b><p>One trusted view of 20+ Shopify stores, with AI that proposes and people approve.</p></a>
+</section>
+
+<section id="contact" class="sec contact" aria-labelledby="contact-h">
+  <h2 class="display talk settle" id="contact-h">Talk to me.</h2>
+  <div class="doors2">
+    <div class="door">
+      <h3>Hiring for a role?</h3>
+      <p>I'm open to Integration Engineer, Full Stack, Technical Lead and Shopify roles, especially in e-commerce, SaaS and AI products.</p>
+      <ul class="links">
+        <li><button class="lnk" type="button" id="copyEmail" data-email="vikasprajapati.dev@gmail.com"><span>vikasprajapati.dev@gmail.com</span><em>Copy</em></button></li>
+        <li><a class="lnk" href="../../../Vikas_Prajapati_Resume.pdf" download><span>Resume, PDF</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a></li>
+        <li><a class="lnk" href="https://www.linkedin.com/in/vkasprajapati/" target="_blank" rel="noopener"><span>LinkedIn</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+        <li><a class="lnk" href="https://github.com/VikasSprajapati" target="_blank" rel="noopener"><span>GitHub</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="door">
+      <h3>Need a website, app or tool?</h3>
+      <p>Tell me what you need, for a role or for your business. It goes straight to my inbox and I reply by email.</p>
+        <form class="cform" action="https://api.web3forms.com/submit" method="POST" data-web3forms-key="44ae0704-d7ac-4e4a-89db-dc029e36bea9">
+          <input type="hidden" name="access_key" value="44ae0704-d7ac-4e4a-89db-dc029e36bea9">
+          <input type="hidden" name="subject" value="New message from your portfolio">
+          <input type="hidden" name="from_name" value="Portfolio contact form">
+          <input type="hidden" name="redirect" value="https://vikassprajapati.github.io/#contact">
+          <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="field-row">
+            <label class="field"><span>Your name</span><input type="text" name="name" required maxlength="100" autocomplete="name"></label>
+            <label class="field"><span>Email</span><input type="email" name="email" required maxlength="150" autocomplete="email"></label>
+          </div>
+          <div class="field-row">
+            <label class="field"><span>Company or business <em>optional</em></span><input type="text" name="company" maxlength="120" autocomplete="organization"></label>
+            <label class="field select"><span>What's it about?</span><select name="topic"><option>Job opportunity</option><option>Website, app or tool for my business</option><option>Something else</option></select></label>
+          </div>
+          <label class="field"><span>Message</span><textarea name="message" rows="5" required maxlength="4000"></textarea></label>
+          <button class="btn solid" type="submit">Send message <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+          <p class="cform-status" role="status" aria-live="polite"></p>
+          <div class="cform-done">
+            <p class="done-h">Message sent.</p>
+            <p>Thanks for writing. I'll reply to the email you gave.</p>
+          </div>
+        </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <span>© <span id="year">2026</span> Vikas Prajapati</span>
+  <span><a href="../../">Home</a> · <a href="../../#work">All case studies</a> · <a href="../../../">Classic design</a></span>
+  <a href="#top">Back to top</a>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="../../assets/js/site.js" defer></script>
+</body>
+</html>

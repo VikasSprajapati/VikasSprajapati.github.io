@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Search Optimizer · Vikas Prajapati</title>
+<meta name="description" content="Case study: an AI agent that audits Shopify stores with eight tools, fixes SEO, AEO and GEO issues, and only counts a fix when the audit confirms it.">
+<meta name="author" content="Vikas Prajapati">
+<link rel="canonical" href="https://vikassprajapati.github.io/work/search-optimizer/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Vikas Prajapati">
+<meta property="og:title" content="Search Optimizer · Case study by Vikas Prajapati">
+<meta property="og:description" content="Case study: an AI agent that audits Shopify stores with eight tools, fixes SEO, AEO and GEO issues, and only counts a fix when the audit confirms it.">
+<meta property="og:url" content="https://vikassprajapati.github.io/work/search-optimizer/">
+<meta property="og:image" content="https://vikassprajapati.github.io/../../../assets/apps/so-fix.jpg">
+<meta property="og:image:secure_url" content="https://vikassprajapati.github.io/../../../assets/apps/so-fix.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1440">
+<meta property="og:image:height" content="900">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Search Optimizer · Case study by Vikas Prajapati">
+<meta name="twitter:description" content="Case study: an AI agent that audits Shopify stores with eight tools, fixes SEO, AEO and GEO issues, and only counts a fix when the audit confirms it.">
+<meta name="twitter:image" content="https://vikassprajapati.github.io/../../../assets/apps/so-fix.jpg">
+<meta name="theme-color" content="#0B0B0C" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F5F5F3" media="(prefers-color-scheme: light)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0A0A'/%3E%3Cpath d='M10 16h7l6 26 6-26h7l-9.5 34h-7z M38 16h10c7 0 11 4 11 10.5S55 37 48 37h-3.5v13H38z m6.5 6v9H48c3 0 4.5-1.6 4.5-4.5S51 22 48 22z' fill='%23F5F5F3'/%3E%3C/svg%3E">
+<link rel="preload" href="../../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(){var d=document.documentElement;d.classList.add('js');var p='storm';try{var t=localStorage.getItem('vp-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);var s=localStorage.getItem('vp-palette');if(s==='storm'||s==='monsoon'||s==='dusk'||s==='ember')p=s;}catch(e){}d.setAttribute('data-palette',p);})();</script>
+<link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body class="case-page">
+<a href="#main" class="skip">Skip to content</a>
+<header class="rail" id="top">
+  <a class="mark" href="../../#hero" aria-label="Vikas Prajapati, home">VP</a>
+  <p class="rail-name"><b>Vikas Prajapati</b><span>Full stack &amp; integration engineer</span></p>
+  <nav class="rail-nav" aria-label="Sections">
+    <ul id="navLinks">
+      <li><a href="../../#work">Work</a></li>
+      <li><a href="../../#storefronts">Stores</a></li>
+      <li><a href="../../#experience">Experience</a></li>
+      <li><a href="../../#projects">Projects</a></li>
+      <li><a href="../../#skills">Skills</a></li>
+      <li><a href="../../#about">About</a></li>
+      <li><a href="../../#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <dl class="cond">
+    <div><dt>Status</dt><dd>Open to roles and freelance projects</dd></div>
+    <div><dt>Based</dt><dd>Navi Mumbai, India</dd></div>
+    <div><dt>Local time</dt><dd><time class="clock">India (IST)</time></dd></div>
+  </dl>
+  <a class="rail-resume" href="../../../Vikas_Prajapati_Resume.pdf" download>Resume, PDF <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a>
+  <div class="tools">
+    <button class="tool" id="themeBtn" type="button" aria-label="Switch between light and dark">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13.5A8 8 0 1 1 10.5 4a6.2 6.2 0 0 0 9.5 9.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>
+    </button>
+    <div class="wx">
+      <button class="tool" id="paletteBtn" type="button" aria-label="Choose a colour weather" aria-haspopup="true" aria-expanded="false" aria-controls="palMenu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18.5h10a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.2 9.3 4.6 4.6 0 0 0 7 18.5z"/></svg>
+      </button>
+      <div class="wx-menu" id="palMenu" role="menu" aria-label="Colour weather" hidden>
+        <p class="wx-title">Weather</p>
+        <button class="pal-opt" type="button" role="menuitemradio" aria-checked="true" data-palette="storm"><span class="sw"><i style="background:#F5F5F3"></i><i style="background:#0A0A0A"></i><i style="background:#7D848C"></i></span><span><b>Storm</b><small>Paper, ink, silver</small></span></button>
+        <button class="pal-opt" type="button" role="menuitemradio" aria-checked="false" data-palette="monsoon"><span class="sw"><i style="background:#EDF1F2"></i><i style="background:#0B2230"></i><i style="background:#1F7FA3"></i></span><span><b>Monsoon</b><small>Wet slate, deep blue, teal</small></span></button>
+        <button class="pal-opt" type="button" role="menuitemradio" aria-checked="false" data-palette="dusk"><span class="sw"><i style="background:#F2F0F6"></i><i style="background:#1A1330"></i><i style="background:#6E4FD0"></i></span><span><b>Dusk</b><small>Lilac grey, night, violet</small></span></button>
+        <button class="pal-opt" type="button" role="menuitemradio" aria-checked="false" data-palette="ember"><span class="sw"><i style="background:#F4F3F1"></i><i style="background:#15110F"></i><i style="background:#D9431A"></i></span><span><b>Ember</b><small>Ash, charcoal, ember</small></span></button>
+        <p class="wx-foot">Light or dark: the sun / moon button.</p>
+      </div>
+    </div>
+    <button class="tool menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 8.5h17M3.5 15.5h17"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <div class="menu-top"><span class="menu-name">Vikas Prajapati</span><button class="tool" id="menuClose" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <nav aria-label="Menu"><ul>
+    <li><a href="../../#work">Work</a></li>
+    <li><a href="../../#storefronts">Stores</a></li>
+    <li><a href="../../#experience">Experience</a></li>
+    <li><a href="../../#projects">Projects</a></li>
+    <li><a href="../../#skills">Skills</a></li>
+    <li><a href="../../#about">About</a></li>
+    <li><a href="../../#contact">Contact</a></li>
+  </ul></nav>
+  <a class="btn line" href="../../../Vikas_Prajapati_Resume.pdf" download>Download resume <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a>
+  <p class="menu-cond">Open to roles and freelance projects · Navi Mumbai · <time class="clock">India (IST)</time></p>
+</div>
+
+<nav class="dock" aria-label="Quick links">
+  <a href="../../#work">Work</a><a href="../../#storefronts">Stores</a><a href="../../#about">About</a><a href="../../#contact">Contact</a>
+</nav>
+
+<main id="main">
+<section class="case-hero" aria-labelledby="case-h">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a><span>/</span><a href="../../#work">Work</a><span>/</span><span aria-current="page">Search Optimizer</span></nav>
+  <h1 class="display case-h1" id="case-h">Search Optimizer</h1>
+  <p class="case-kind">Internal product at Ergode</p>
+  <p class="lead">An AI agent that fixes SEO issues, and proves each fix worked.</p>
+  <p class="lead-2">Search Optimizer audits Shopify stores with eight tools, combines them into one comparable SEO, AEO and GEO score, and uses an AI agent to fix the issues in the theme and the store's content. A fix only counts when the audit tool itself confirms it.</p>
+  <dl class="facts-grid"><div><dt>My role</dt><dd>Lead developer: product decisions, full stack build and deployment</dd></div><div><dt>Timeline</dt><dd>Oct 2026 to present, live in production</dd></div><div><dt>Used by</dt><dd>The SEO team and management, across 10 Shopify stores</dd></div><div><dt>How it was built</dt><dd>With Claude Code as AI pair programmer; I set the architecture and prompts, and reviewed every change</dd></div></dl>
+  <div class="case-figs"><p class="lead-fig"><b>88</b><span>issues confirmed fixed in 30 days</span></p><dl class="minor"><div><dt>$0.40</dt><dd>AI cost per confirmed issue</dd></div><div><dt>95%</dt><dd>of AI input served from cache</dd></div><div><dt>8 → 1</dt><dd>audit tools, one score</dd></div></dl></div>
+  <figure class="shot "><img src="../../../assets/apps/so-dashboard.jpg" width="1440" height="900" decoding="async" alt="Search Optimizer dashboard" data-zoom="Search Optimizer dashboard"><figcaption>ai.ergodeapps.com/seo-optimizer · Dashboard. Store names are blurred.</figcaption></figure>
+</section>
+<section class="sec cs">
+  <div class="sec-head"><h2 class="display settle">The problem</h2><p>Stores need to rank in classic search (SEO), answer engines (AEO) and AI search like ChatGPT and Perplexity (GEO). The old workflow could not keep up.</p></div>
+  <div class="feat"><div class="card reveal"><h3>Fragmented audits</h3><p>Results came from many separate tools, and their scores were not comparable.</p></div><div class="card reveal"><h3>Manual fixing</h3><p>Fixing meant uploading audit files to a chat AI and copying the edits into Shopify by hand.</p></div><div class="card reveal"><h3>No proof</h3><p>Nobody could tell which fixes had actually worked.</p></div></div>
+</section>
+<section class="sec cs">
+  <div class="sec-head"><h2 class="display settle">What I built</h2><p>One workspace per store, one portfolio view, and an agent that does the fixing.</p></div>
+  <div class="feature-row"><div class="fr-text"><h3>One score per store, explained</h3><p>Eight tools run side by side and feed weighted Overall, SEO, AEO and GEO scores.</p><ul class="ticks"><li>SEOmator, PageSpeed (median of 3 runs), GEO readiness, AI citability, brand presence, rich results, site crawl, Search Console</li><li>Weights adjustable per tool; click any score to see how it was calculated</li><li>A 'highest reachable' estimate shows what fixing every app-fixable issue would be worth</li></ul></div><figure class="shot "><span class="tab">Audit</span><img src="../../../assets/apps/so-store.jpg" width="1440" height="900" loading="lazy" decoding="async" alt="Search Optimizer store overview" data-zoom="Search Optimizer store overview"><figcaption>ai.ergodeapps.com/seo-optimizer</figcaption></figure></div>
+<div class="feature-row"><div class="fr-text"><h3>Fixes that are confirmed, not claimed</h3><p>Every published fix is compared with the audits before and after it, which are never changed.</p><ul class="ticks"><li>Issues count as fixed only when the next audit no longer reports them</li><li>Problems on pages counted, so partial progress is visible</li><li>A celebration for measured gains only; a fix that changed nothing gets none</li></ul></div><figure class="shot "><span class="tab">Fix</span><img src="../../../assets/apps/so-fix.jpg" width="1440" height="900" loading="lazy" decoding="async" alt="Search Optimizer AI fix confirmed by the audit" data-zoom="Search Optimizer AI fix confirmed by the audit"><figcaption>ai.ergodeapps.com/seo-optimizer</figcaption></figure></div>
+<div class="feature-row"><div class="fr-text"><h3>Every fix reviewable and reversible</h3><p>The AI edits a copy of the theme. Nothing goes live until a person reviews it and presses Publish.</p><ul class="ticks"><li>Preview theme on Shopify, theme check, and the code diff</li><li>Publish copies only the changed files; an automatic theme backup comes first</li><li>One-click rollback, which refuses to overwrite edits made since</li><li><b>Fix across stores:</b> a verified fix is reused on stores with the same theme</li></ul></div><figure class="shot "><span class="tab">Review</span><img src="../../../assets/apps/so-fixes.jpg" width="1440" height="900" loading="lazy" decoding="async" alt="Search Optimizer AI fixes list" data-zoom="Search Optimizer AI fixes list"><figcaption>ai.ergodeapps.com/seo-optimizer</figcaption></figure></div>
+<div class="feature-row"><div class="fr-text"><h3>AI cost you can see</h3><p>Every fix is metered, so the team can see what each confirmed improvement cost.</p><ul class="ticks"><li>Spend limits per fix and per bulk run, with an estimate before every run</li><li>Spend per day, per store and per model</li><li>Cost per confirmed issue: <b>$0.40</b> over 30 days</li><li>Prompt caching: <b>95%</b> of input tokens served from cache</li></ul></div><figure class="shot "><span class="tab">Cost</span><img src="../../../assets/apps/so-costs.jpg" width="1440" height="900" loading="lazy" decoding="async" alt="Search Optimizer AI costs" data-zoom="Search Optimizer AI costs"><figcaption>ai.ergodeapps.com/seo-optimizer</figcaption></figure></div>
+
+</section>
+<section class="sec cs">
+  <div class="sec-head"><h2 class="display settle">How it works</h2><p>The agent doesn't get to declare victory. Every fix goes through a verification loop.</p></div>
+  <ol class="flow" style="--n:6"><li class="flow-step"><span class="k">01</span><h3>Audit</h3><ul><li>8 tools per store</li><li>Pages fetched once, shared</li></ul></li><li class="flow-step"><span class="k">02</span><h3>Score</h3><ul><li>Weighted Overall, SEO, AEO, GEO</li><li>Inputs stored per audit</li></ul></li><li class="flow-step"><span class="k">03</span><h3>Fix</h3><ul><li>Claude or Gemini with tool use</li><li>Theme copy + Admin API content</li></ul></li><li class="flow-step"><span class="k">04</span><h3>Verify</h3><ul><li>Sees the rendered preview</li><li>Runs the audit's own rule</li><li>Retries with evidence</li></ul></li><li class="flow-step"><span class="k">05</span><h3>Publish</h3><ul><li>Human review of the diff</li><li>Backup, then changed files only</li></ul></li><li class="flow-step"><span class="k">06</span><h3>Confirm</h3><ul><li>Next audit waits for Shopify</li><li>Fixed only if the tool agrees</li></ul></li></ol><div class="callout reveal" style="margin-top:22px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>"Fixed" only counts when the audit tool agrees.</div>
+</section>
+<section class="sec cs">
+  <div class="sec-head"><h2 class="display settle">The bigger win: why fixes looked ineffective</h2><p>Early on, only about 10% of issues were being confirmed. Root-cause analysis found four causes, and the redesign fixed all of them.</p></div>
+  <ul class="list"><li>Scoring settings were changing mid-test, so comparisons now re-score both audits <b>like for like</b></li><li>The AI was working blind, so it now <b>sees the rendered pages</b></li><li>Issues went to the wrong place, so <b>theme and content fixes happen in one run</b></li><li>Confirmation ran before Shopify updated, so the audit now <b>waits for the store to settle</b></li></ul>
+</section>
+<section class="sec cs">
+  <div class="sec-head"><h2 class="display settle">Results</h2><p>Measured over the last 30 days at the time of writing (Nov 2026).</p></div>
+  <dl class="proof proof-4"><div><dt>88</dt><dd>issues confirmed fixed</dd></div><div><dt>25</dt><dd>fixes published</dd></div><div><dt>$0.40</dt><dd>per confirmed issue</dd></div><div><dt>95%</dt><dd>input from cache</dd></div></dl>
+</section>
+<section class="sec cs">
+  <div class="sec-head"><h2 class="display settle">What I learned</h2></div>
+  <ol class="lessons"><li><span class="n">1</span><h3>Don't let an agent grade its own work</h3><p>The agent saying "fixed" meant little. Running the audit tool's own rule on a live preview made the results trustworthy.</p></li><li><span class="n">2</span><h3>Measure like for like</h3><p>A score that moves because a weight changed is noise. Comparisons re-score both audits the same way before showing a change.</p></li><li><span class="n">3</span><h3>Make AI cost visible</h3><p>Showing cost per confirmed issue turned "is the AI worth it?" from a feeling into a number.</p></li></ol>
+</section>
+<section class="sec cs">
+  <div class="sec-head"><h2 class="display settle">Stack</h2></div>
+  <dl class="skills"><div><dt>Back end</dt><dd>Node.js <i>/</i> Express <i>/</i> TypeScript <i>/</i> Drizzle ORM <i>/</i> MySQL · AWS RDS <i>/</i> Job workers</dd></div><div><dt>Front end</dt><dd>React 19 <i>/</i> Vite <i>/</i> Tailwind CSS 4 <i>/</i> Light & dark themes</dd></div><div><dt>AI</dt><dd>Claude API <i>/</i> Gemini API <i>/</i> Tool-use agents <i>/</i> Prompt caching</dd></div><div><dt>Shopify</dt><dd>Shopify CLI <i>/</i> Admin GraphQL API <i>/</i> Theme preview</dd></div><div><dt>Quality</dt><dd>Playwright <i>/</i> Zod <i>/</i> cheerio <i>/</i> GitLab CI <i>/</i> Company SSO</dd></div></dl>
+</section>
+
+<section class="sec next-case" aria-label="More case studies">
+  <a class="next-card" href="../../work/commerce-optimizer/"><span>Previous case study</span><b>Commerce Optimizer</b><p>One trusted view of 20+ Shopify stores, with AI that proposes and people approve.</p></a>
+  <a class="next-card" href="../../work/zob-connect/"><span>Next case study</span><b>Zob Connect</b><p>A field-force HRMS: web console plus Android and iOS apps, shipped in two months.</p></a>
+</section>
+
+<section id="contact" class="sec contact" aria-labelledby="contact-h">
+  <h2 class="display talk settle" id="contact-h">Talk to me.</h2>
+  <div class="doors2">
+    <div class="door">
+      <h3>Hiring for a role?</h3>
+      <p>I'm open to Integration Engineer, Full Stack, Technical Lead and Shopify roles, especially in e-commerce, SaaS and AI products.</p>
+      <ul class="links">
+        <li><button class="lnk" type="button" id="copyEmail" data-email="vikasprajapati.dev@gmail.com"><span>vikasprajapati.dev@gmail.com</span><em>Copy</em></button></li>
+        <li><a class="lnk" href="../../../Vikas_Prajapati_Resume.pdf" download><span>Resume, PDF</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a></li>
+        <li><a class="lnk" href="https://www.linkedin.com/in/vkasprajapati/" target="_blank" rel="noopener"><span>LinkedIn</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+        <li><a class="lnk" href="https://github.com/VikasSprajapati" target="_blank" rel="noopener"><span>GitHub</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="door">
+      <h3>Need a website, app or tool?</h3>
+      <p>Tell me what you need, for a role or for your business. It goes straight to my inbox and I reply by email.</p>
+        <form class="cform" action="https://api.web3forms.com/submit" method="POST" data-web3forms-key="44ae0704-d7ac-4e4a-89db-dc029e36bea9">
+          <input type="hidden" name="access_key" value="44ae0704-d7ac-4e4a-89db-dc029e36bea9">
+          <input type="hidden" name="subject" value="New message from your portfolio">
+          <input type="hidden" name="from_name" value="Portfolio contact form">
+          <input type="hidden" name="redirect" value="https://vikassprajapati.github.io/#contact">
+          <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="field-row">
+            <label class="field"><span>Your name</span><input type="text" name="name" required maxlength="100" autocomplete="name"></label>
+            <label class="field"><span>Email</span><input type="email" name="email" required maxlength="150" autocomplete="email"></label>
+          </div>
+          <div class="field-row">
+            <label class="field"><span>Company or business <em>optional</em></span><input type="text" name="company" maxlength="120" autocomplete="organization"></label>
+            <label class="field select"><span>What's it about?</span><select name="topic"><option>Job opportunity</option><option>Website, app or tool for my business</option><option>Something else</option></select></label>
+          </div>
+          <label class="field"><span>Message</span><textarea name="message" rows="5" required maxlength="4000"></textarea></label>
+          <button class="btn solid" type="submit">Send message <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+          <p class="cform-status" role="status" aria-live="polite"></p>
+          <div class="cform-done">
+            <p class="done-h">Message sent.</p>
+            <p>Thanks for writing. I'll reply to the email you gave.</p>
+          </div>
+        </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <span>© <span id="year">2026</span> Vikas Prajapati</span>
+  <span><a href="../../">Home</a> · <a href="../../#work">All case studies</a> · <a href="../../../">Classic design</a></span>
+  <a href="#top">Back to top</a>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="../../assets/js/site.js" defer></script>
+</body>
+</html>
