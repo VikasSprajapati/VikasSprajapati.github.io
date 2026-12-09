@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vikassprajapati.github.io/freelance/sitemap.xml
